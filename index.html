@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória - JS Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./logo.jpg">
+</head>
+<body>
+
+    <div class="controls">
+        <h1>Jogo da Memória</h1>
+        <div class="buttons">
+            <button onclick="iniciarJogo(6)" class="btn">Fácil (6)</button>
+            <button onclick="iniciarJogo(12)" class="btn">Normal (12)</button>
+            <button onclick="iniciarJogo(20)" class="btn">Difícil (20)</button>
+        </div>
+        <p id="status-msg">Escolha um nível para começar!</p>
+    </div>
+
+    <div class="memory-game" id="tabuleiro">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
